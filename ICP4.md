@@ -1,4 +1,15 @@
-ICP4
+## Hive
+
+### Task: 
+* To write Hive Queries
+
+### Features:
+* Hadoop
+* Hive
+* HDFS
+
+### Questions
+### Code:
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP4/Documents/1.png)
 
