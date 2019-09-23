@@ -36,8 +36,13 @@
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP5/Documents/10.png)
 
+### Part 3:
+
+### Query1:
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP5/Documents/11.png)
 
+### Query2:
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP5/Documents/12.png)
 
+### Query3:
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP5/Documents/13.png)
