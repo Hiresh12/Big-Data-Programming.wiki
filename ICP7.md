@@ -19,7 +19,7 @@ ICP7
 
 ## QUERY1:
 
-**** List the empID,ename,jobtitle,and hiredate of employee from the employee table.
+** List the empID,ename,jobtitle,and hiredate of employee from the employee table**.
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP7/query1.PNG)
 
 
