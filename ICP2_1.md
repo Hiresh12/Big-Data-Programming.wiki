@@ -14,16 +14,24 @@
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/1.PNG)
 
+## Input
+
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/2.PNG)
+
+## Output
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/3.PNG)
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/4.PNG)
 
+## Task-2
+
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/5.PNG)
+
+## Input
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/6.PNG)
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/7.PNG)
+## Output
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/8.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP8/documents/7.PNG)
