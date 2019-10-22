@@ -49,3 +49,10 @@ Merge Sort Output:
 
 ### DFS Explanation
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP9/documents/DFS_Explanation.PNG)
+
+### References
+
+* [https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13](https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13)
+* [http://spark.apache.org/documentation](http://spark.apache.org/documentation)
+* [https://www.geeksforgeeks.org/merge-sort/](https://www.geeksforgeeks.org/merge-sort/)
+
