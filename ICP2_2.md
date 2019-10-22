@@ -12,6 +12,7 @@ To write map reduce program for merge sort and Depth First Search in Spark.
 Tasks:
 
 1. Merge Sort Algorithm
+
 **Merge Sort is a Divide and Conquer algorithm. It divides input array in two halves, calls itself for the two halves and then merges the two sorted halves. The merge () function is used for merging two halves. The merge (arr, l, m, r) is key process that assumes that arr[l..m] and arr[m+1..r] are sorted and merges the two sorted sub-arrays into one.**
 
 ### Merge Sort Implementation (User Defined Function)
@@ -40,11 +41,11 @@ Merge Sort Output:
 ### Calling DFS from Main method
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP9/documents/DFS_Main.PNG)
 
-DFS Input 
+### DFS Input 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP9/documents/DFS_input.PNG)
 
-DFS Output
+### DFS Output
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP9/documents/DFS_output.PNG)
 
-DFS Explanation
+### DFS Explanation
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP9/documents/DFS_Explanation.PNG)
