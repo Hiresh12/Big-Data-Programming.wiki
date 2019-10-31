@@ -11,10 +11,14 @@ To write spark SQL queries to import and export data and to perform some manipul
 ### Tasks:
 
 ### Part –1:
-### 1.Importthe dataset and create data framesdirectly on import. 
+### 1.Import the dataset and create data frames directly on import. 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP10/Source/1.PNG)
 ### 2.Save data to file.
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP10/Source/2.PNG)
+### Output File:
+
+[https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP10/Documents/surveycopy1.csv/part-00000-a1359f40-a235-479b-a622-88e0ad6f0528-c000.csv](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP10/Documents/surveycopy1.csv/part-00000-a1359f40-a235-479b-a622-88e0ad6f0528-c000.csv)
+
 ### 3.Check for Duplicate records in the dataset.
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP10/Source/3.PNG)
 ### 4.Apply Union operation on the dataset and order the output by CountryName alphabetically. 
