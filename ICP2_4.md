@@ -17,6 +17,8 @@ To write a spark word count program of Spark Streaming received from a data serv
 ### 1.Spark Streaming using Log File Generator:  
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP11/1.PNG)
 
+Log Files : [https://github.com/Hiresh12/Big-Data-Programming/tree/master/ICP11/log](https://github.com/Hiresh12/Big-Data-Programming/tree/master/ICP11/log)
+
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP11/2.PNG)
 
 ### Spark Streamingfor TCP Socket: 
