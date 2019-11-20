@@ -50,16 +50,16 @@ To write a spark program to import datasets and create graph from the dataset us
 # Bonus
 
 ## Vertex degree
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_1.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_4.PNG)
 
 ## What are the most common destinations in the dataset from location to location?
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_2.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_1.PNG)
 
 ## What is the station with the highest ratio of in degrees but fewest out degrees? As in, what station acts as almost a pure trip sink? A station where trips end at but rarely start from.
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_3.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_2.PNG)
 
 ## Save graphs generated to a file.
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_4.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_3.PNG)
