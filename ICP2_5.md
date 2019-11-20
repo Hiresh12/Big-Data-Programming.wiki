@@ -63,3 +63,11 @@ To write a spark program to import datasets and create graph from the dataset us
 ## Save graphs generated to a file.
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP12/bonus_3.PNG)
+
+### References
+
+[https://spark.apache.org/docs/latest/graphx-programming-guide.html](https://spark.apache.org/docs/latest/graphx-programming-guide.html)
+
+[https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/](https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/)
+
+[https://databricks.com/blog/2016/03/03/introducing-graphframes.html](https://databricks.com/blog/2016/03/03/introducing-graphframes.html)
