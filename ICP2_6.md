@@ -17,17 +17,17 @@ To write a spark program to import datasets and create graph from the dataset us
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/2.PNG)
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/3.PNG)
-
 ## Triangle Count
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/4.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/3.PNG)
 
 ## Find Shortest Paths w.r.t. Landmarks
 
-![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/5.PNG)
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/4.PNG)
 
 ## Apply Page Rank algorithm on the dataset.
+
+![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/5.PNG)
 
 ![](https://github.com/Hiresh12/Big-Data-Programming/blob/master/ICP13/6.PNG)
 
